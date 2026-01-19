@@ -1,0 +1,43 @@
+body {
+    background-color: blue;
+}
+
+.desktop-text, .tablet-text, .moible-text {
+    text-align: center;
+    font-size: 3rem;
+}
+
+.tablet-text, .moible-text {
+    display: none;
+}
+
+/* Media Queries  */
+
+@media screen and (max-width: 1024px) {
+    body {
+        background-color: #6250ff;
+        
+    }
+    .desktop-text {
+        display: none;
+    }
+
+    .tablet-text {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    body {
+        background-color: #505477;
+    }
+
+    .tablet-text {
+        display: none;
+    }
+
+    .moible-text {
+        display: block;
+    }
+}
+
